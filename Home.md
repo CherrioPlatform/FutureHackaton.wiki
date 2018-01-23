@@ -1,3 +1,5 @@
+Installation guide
+
 **Prerequisites:
 
 Install GIT client and clone FutureHackaton repository:
