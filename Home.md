@@ -4,7 +4,9 @@
 
 Install GIT client and clone FutureHackaton repository:
 
-`git clone https://github.com/CherrioPlatform/FutureHackaton.git`
+```bash
+git clone https://github.com/CherrioPlatform/FutureHackaton.git
+```
 
 ## DATABASE
 
@@ -15,8 +17,10 @@ MySQL database server (tested with MariaDB 10.1.24)
 Installation: 
 
 ### Checkout **database** branch:
-`git checkout https://github.com/CherrioPlatform/FutureHackaton.git`
-1.2 Execute databaseMPV.sql to deploy all required tables. Tables are already populated with demo data.
+```bash
+git checkout https://github.com/CherrioPlatform/FutureHackaton.git
+```
+### Execute databaseMPV.sql to deploy all required tables. Tables are already populated with demo data.
 
 ## PLATFORM
 
@@ -35,7 +39,7 @@ Installation:
 > TWITTER_CONSUMER_SECRET
 > FACEBOOK_ID
 
-# SMART-CONTRACT
+# Smart Contract
 
 Requirements: 
 
