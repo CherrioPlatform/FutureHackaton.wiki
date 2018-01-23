@@ -8,13 +8,13 @@ Install GIT client and clone FutureHackaton repository:
 git clone https://github.com/CherrioPlatform/FutureHackaton.git
 ```
 
-## DATABASE
+## Database
 
 Requirements: 
 
 MySQL database server (tested with MariaDB 10.1.24)
 
-Installation: 
+Installation:
 
 ### Checkout **database** branch:
 ```bash
@@ -22,7 +22,7 @@ git checkout https://github.com/CherrioPlatform/FutureHackaton.git
 ```
 ### Execute databaseMPV.sql to deploy all required tables. Tables are already populated with demo data.
 
-## PLATFORM
+## Platform
 
 Requirements: 
 
@@ -30,11 +30,13 @@ Apache server that supports PHP (tested with PHP version 5.6.3)
 
 Installation: 
 
-## Checkout **platform** branch:
-`git checkout https://github.com/CherrioPlatform/FutureHackaton.git`
-## Move all data to path, where you want to be located.
-## Update config file (application/config/database.php) with connections string and authentication data from your database server. If used on same machine, you can use localhost.
-## Update Twitter and Facebook authorization tokens (application/config/constants.php):
+- Checkout **platform** branch:
+```bash
+git checkout https://github.com/CherrioPlatform/FutureHackaton.git
+```
+- Move all data to path, where you want to be located.
+- Update config file (application/config/database.php) with connections string and authentication data from your database server. If used on same machine, you can use localhost.
+- Update Twitter and Facebook authorization tokens (application/config/constants.php):
 > TWITTER_CONSUMER_KEY
 > TWITTER_CONSUMER_SECRET
 > FACEBOOK_ID
