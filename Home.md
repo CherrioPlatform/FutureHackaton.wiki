@@ -1,4 +1,4 @@
-[LIVE DEMO](http://futurehack.cherr.io/)
+Check out our [LIVE DEMO](http://futurehack.cherr.io/).
 
 # Installation guide
 
