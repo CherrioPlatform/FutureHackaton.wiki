@@ -12,7 +12,7 @@ git clone https://github.com/CherrioPlatform/FutureHackaton.git
 
 ### Requirements: 
 
-MySQL database server (tested with MariaDB 10.1.24)
+MySQL database server (tested with `MariaDB` 10.1.24)
 
 ### Installation:
 
