@@ -2,7 +2,7 @@
 
 ### Prerequisites:
 
-Install GIT client and clone FutureHackaton repository:
+Install `git` client and clone FutureHackaton repository:
 
 ```bash
 git clone https://github.com/CherrioPlatform/FutureHackaton.git
