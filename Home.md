@@ -37,13 +37,15 @@ git checkout https://github.com/CherrioPlatform/FutureHackaton.git
 - Move all data to path, where you want to be located.
 - Update config file (application/config/database.php) with connections string and authentication data from your database server. If used on same machine, you can use localhost.
 - Update Twitter and Facebook authorization tokens (application/config/constants.php):
-> TWITTER_CONSUMER_KEY
-> TWITTER_CONSUMER_SECRET
-> FACEBOOK_ID
+```bash
+TWITTER_CONSUMER_KEY
+TWITTER_CONSUMER_SECRET
+FACEBOOK_ID
+```
 
 ## Smart Contract
 
-###Requirements: 
+### Requirements: 
 
 All smart contracts should be deployed on Rinkeby Ethereum testnet (Solidity v.0.4.19 used)
 
