@@ -12,7 +12,7 @@ git clone https://github.com/CherrioPlatform/FutureHackaton.git
 
 ### Requirements: 
 
-MySQL database server (tested with `MariaDB` 10.1.24)
+MySQL database server (tested with `MariaDB` version 10.1.24)
 
 ### Installation:
 
@@ -26,7 +26,7 @@ Execute `databaseMPV.sql` to deploy all required tables. Tables are already popu
 
 ### Requirements: 
 
-Apache server that supports PHP (tested with PHP version 5.6.3)
+Apache server that supports `PHP` (tested with `PHP` version 5.6.3)
 
 ### Installation: 
 
@@ -55,5 +55,5 @@ All smart contracts should be deployed on Rinkeby Ethereum testnet (Solidity v.0
 ```bash
 git checkout https://github.com/CherrioPlatform/FutureHackaton.git
 ```
-- Deploy campaignToken.sol using environment of your choice (e.g. Online Solidity Browser 0.4.20 commit)
+- Deploy campaignToken.sol using environment of your choice (e.g. Online Solidity Browser version 0.4.20 commit)
 - Check on Etherscan.io for smart contract's address.
