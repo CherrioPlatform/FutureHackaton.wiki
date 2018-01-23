@@ -20,7 +20,7 @@ Checkout **database** branch:
 ```bash
 git checkout https://github.com/CherrioPlatform/FutureHackaton.git
 ```
-Execute `databaseMPV.sql` to deploy all required tables. Tables are already populated with demo data.
+Execute `databaseMVP.sql` to deploy all required tables. Tables are already populated with demo data.
 
 ## Platform
 
