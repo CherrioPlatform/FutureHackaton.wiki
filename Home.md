@@ -43,7 +43,9 @@ All smart contracts should be deployed on Rinkeby Ethereum testnet (Solidity v.0
 
 Installation:
 
-## Checkout **smart-contracts** branch:
-`git checkout https://github.com/CherrioPlatform/FutureHackaton.git`
-## Deploy campaignToken.sol using environment of your choice (e.g. Online Solidity Browser 0.4.20 commit)
-## Check on Etherscan.io for smart contract's address.
+- Checkout **smart-contracts** branch:
+```bash
+git checkout https://github.com/CherrioPlatform/FutureHackaton.git
+```
+- Deploy campaignToken.sol using environment of your choice (e.g. Online Solidity Browser 0.4.20 commit)
+- Check on Etherscan.io for smart contract's address.
