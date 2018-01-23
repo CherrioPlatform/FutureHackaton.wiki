@@ -10,25 +10,25 @@ git clone https://github.com/CherrioPlatform/FutureHackaton.git
 
 ## Database
 
-Requirements: 
+### Requirements: 
 
 MySQL database server (tested with MariaDB 10.1.24)
 
-Installation:
+### Installation:
 
-### Checkout **database** branch:
+Checkout **database** branch:
 ```bash
 git checkout https://github.com/CherrioPlatform/FutureHackaton.git
 ```
-### Execute databaseMPV.sql to deploy all required tables. Tables are already populated with demo data.
+Execute `databaseMPV.sql` to deploy all required tables. Tables are already populated with demo data.
 
 ## Platform
 
-Requirements: 
+### Requirements: 
 
 Apache server that supports PHP (tested with PHP version 5.6.3)
 
-Installation: 
+### Installation: 
 
 - Checkout **platform** branch:
 ```bash
@@ -41,13 +41,13 @@ git checkout https://github.com/CherrioPlatform/FutureHackaton.git
 > TWITTER_CONSUMER_SECRET
 > FACEBOOK_ID
 
-# Smart Contract
+## Smart Contract
 
-Requirements: 
+###Requirements: 
 
 All smart contracts should be deployed on Rinkeby Ethereum testnet (Solidity v.0.4.19 used)
 
-Installation:
+### Installation:
 
 - Checkout **smart-contracts** branch:
 ```bash
