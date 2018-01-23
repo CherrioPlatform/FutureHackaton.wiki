@@ -6,7 +6,7 @@ Install GIT client and clone FutureHackaton repository:
 
 `git clone https://github.com/CherrioPlatform/FutureHackaton.git`
 
-1. DATABASE
+## DATABASE
 
 Requirements: 
 
@@ -14,7 +14,7 @@ MySQL database server (tested with MariaDB 10.1.24)
 
 Installation: 
 
-1.1 Checkout **database** branch:
+### Checkout **database** branch:
 `git checkout https://github.com/CherrioPlatform/FutureHackaton.git`
 1.2 Execute databaseMPV.sql to deploy all required tables. Tables are already populated with demo data.
 
