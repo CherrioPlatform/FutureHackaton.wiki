@@ -1,3 +1,5 @@
+[LIVE DEMO](http://futurehack.cherr.io/)
+
 # Installation guide
 
 ### Prerequisites:
