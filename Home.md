@@ -6,6 +6,11 @@ Read our [Vision, Goals & Roadmap](https://github.com/CherrioPlatform/FutureHack
 
 Check out our [LIVE DEMO](http://futurehack.cherr.io/).
 
+
+# Instructions to test the platform
+
+Read our [instructions](https://github.com/CherrioPlatform/FutureHackaton/wiki/Donation-process) step by step.
+
 # Installation guide
 
 ### Prerequisites:
