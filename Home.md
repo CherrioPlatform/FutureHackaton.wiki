@@ -1,6 +1,6 @@
-# Vision & Roadmap
+# Vision, Goals & Roadmap
 
-Read our [Vision, Goals & Roadmap](https://github.com/CherrioPlatform/FutureHackaton/wiki/Vision-&-Roadmap).
+Read our [Vision, Goals & Roadmap](https://github.com/CherrioPlatform/FutureHackaton/wiki/Vision,-Goals-&-Roadmap).
 
 # Demo
 
