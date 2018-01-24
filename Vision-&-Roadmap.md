@@ -2,7 +2,7 @@ Future Hack - SDG #18 Charities and humanitarian aid
 
 ## 1. Vision
 
-During the FutureHack hackathon we were working on our own SDG. We named it SDG for Charities and humanitarian aid. 
+During the FutureHack hackathon we were working on our own SDG. We named it SDG #18: Charities and humanitarian aid. 
 
 We created our own challenge, as charities and aid organizations are at the forefront of helping those who have been forgotten by the world. These organizations have an immense impact on the lives of the most vulnerable people, animals, and environments. However, they have difficulties in adapting to the new world. They have difficulties in raising funds and activating people to spread the word. This lack of know-how is leaving donations on the table and thus hurts the ones who need help the most. 
 
