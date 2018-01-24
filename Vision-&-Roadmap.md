@@ -1,4 +1,4 @@
-Future Hack - SDG#18: Charities and humanitarian aid
+Future Hack - SDG #18 Charities and humanitarian aid
 
 ## 1.Vision
 
