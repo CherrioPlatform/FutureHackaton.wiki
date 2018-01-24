@@ -18,7 +18,7 @@ If more than half of donors vote as No, 60% of funds are automatically withdrawn
 
 **IMPORTANT:** Voting currently works only with MetaMask. Every donor should import address that was used for donation. Address for donation should be same as address used with registration.
 
-# Instructions
+# Instructions for testing
 
 Please, follow the steps below.
 
@@ -69,7 +69,7 @@ Private key:
 
 2. Choose a campaign on homepage and donate some Ethers from MyEtherWallet or MetaMask to fill up 100% funds. Network must be always set to testnet Rinkeby (etherscan.io).
 
-3. With demo organization logins you can log in and upload documents (images only) on campaigns that are finished and belongs to organization that is logged in.
+3. With demo organization login details you can log in and upload documents (images only) on campaigns that are finished and belongs to organization that is logged in.
 
 ```bash
 DEMO ORGANIZATION LOGIN 1
@@ -103,4 +103,5 @@ Password: 4CN7
 
 5. Log in with account that donated for successful campaign. Go to campaign details and there you will see uploaded documents and vote buttons that appeared (GOOD and BAD).
 
-6. Click on vote button GOOD or BAD and
+6. Click on vote button GOOD or BAD and MetaMask popup should appear. Next send your vote. If your vote was successfull, you should see text: "You already voted"!
+
