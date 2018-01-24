@@ -16,5 +16,5 @@ If more than half od donors vote as Yes, 60% of funds are automatically withdraw
 
 If more than half of donors vote as No, 60% of funds are automatically withdrawn to emergency pool. http://futurehack.cherr.io/en/emergency-pool
 
-**IMPORTANT:** Voting currently works only with MetaMask. Every donor should import address used for donation. Address for donation should be same as address used with registration.
+**IMPORTANT:** Voting currently works only with MetaMask. Every donor should import address that was used for donation. Address for donation should be same as address used with registration.
 
