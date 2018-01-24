@@ -1,3 +1,7 @@
+# Vision & Roadmap
+
+Read our [Vision & Roadmap](https://github.com/CherrioPlatform/FutureHackaton/wiki/Vision-&-Roadmap).
+
 # Demo
 
 Check out our [LIVE DEMO](http://futurehack.cherr.io/).
