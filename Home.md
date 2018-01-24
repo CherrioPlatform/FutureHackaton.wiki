@@ -76,4 +76,7 @@ git checkout https://github.com/CherrioPlatform/FutureHackaton.git
 
 ### Usage:
 
-To use some of our features (e.g. voting for campaign documents), you need to install MetaMask plugin. MetaMask should be used with Rinkeby Ethereum Network. We kindly suggest to create new ETH address when Rinkeby Ethereum Network is selected. How to install MetaMask you can check here: https://www.cryptocompare.com/wallets/guides/how-to-use-metamask/
+To use some of our features (e.g. voting for campaign documents), you need to install MetaMask plugin. MetaMask should be used with Rinkeby Ethereum Network. We kindly suggest to create new ETH address when Rinkeby Ethereum Network is selected.
+This ETH address should be used in registration and also when sending Ethers.
+
+How to install MetaMask you can check here: https://www.cryptocompare.com/wallets/guides/how-to-use-metamask/
