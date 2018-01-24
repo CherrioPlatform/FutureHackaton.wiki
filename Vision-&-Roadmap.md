@@ -1,6 +1,6 @@
 Future Hack - SDG #18 Charities and humanitarian aid
 
-## 1.Vision
+## 1. Vision
 
 Hello, my name is Simon Sovič and I’m presenting CHERR.IO, a blockchain solution for all charitable and humanitarian organizations. 
 
