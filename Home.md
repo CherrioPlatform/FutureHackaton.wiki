@@ -14,7 +14,7 @@ or
 
 https://www.ntu.edu.sg/home/ehchua/programming/webprogramming/AMP_Setup.html (Linux)
 
-Get GIT client from:
+Get `git` client from:
 
 https://git-scm.com/downloads
 
