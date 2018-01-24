@@ -1,6 +1,6 @@
 # How donation process works?
 
-Every registered user can donate from ETH address from Rinkeby Ethereum Network that was used in registration form.
+Every registered user can donate from ETH address created on Rinkeby Ethereum Network.
 
 Campaigns currenlty ends when all funds have been raised. After that organization gets 40% of all funds directly withdrawn to campaign's address. Then organization needs to provide documents, proving how they spent these funds. 
 
@@ -16,5 +16,5 @@ If more than half od donors vote as Yes, 60% of funds are automatically withdraw
 
 If more than half of donors vote as No, 60% of funds are automatically withdrawn to emergency pool. http://futurehack.cherr.io/en/emergency-pool
 
-Voting currently works only with MetaMask. Every donor should import address used for donation. Address for donation should be same as address used with registration.
+**IMPORTANT:** Voting currently works only with MetaMask. Every donor should import address used for donation. Address for donation should be same as address used with registration.
 
